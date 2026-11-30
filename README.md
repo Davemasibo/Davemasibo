@@ -37,9 +37,9 @@ I build useful digital systems from the infrastructure up: FTTH and GPON deploym
 ## GitHub at a glance
 
 <!-- PROFILE_STATS:START -->
-**38** public repositories · **5** followers  
-Latest repository activity: **November 21, 2026** ([fortunett_technologies_](https://github.com/Davemasibo/fortunett_technologies_))  
-Last refreshed: **November 23, 2026**
+**38** public repositories · **6** followers  
+Latest repository activity: **November 30, 2026** ([fortunett_technologies_](https://github.com/Davemasibo/fortunett_technologies_))  
+Last refreshed: **November 30, 2026**
 <!-- PROFILE_STATS:END -->
 
 ## Connect
